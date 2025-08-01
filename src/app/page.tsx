@@ -39,7 +39,7 @@ const QuestionAnswer: React.FC<QuestionAnswerProps> = ({ questionNumber, questio
         className={`mt-2 overflow-hidden transition-all duration-600 ease-in-out ${isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"
           }`}
       >
-        <p className={`text-[17px] w-[90%] sm:w-[93%] md:text-[22px] ${isDarkMode ? 'text-white' : 'text-black'}`}>{answer}</p>
+        <p className={`text-[17px] w-[93%] sm:w-[90%] md:text-[22px] ${isDarkMode ? 'text-white' : 'text-black'}`}>{answer}</p>
       </div>
     </div>
   );
